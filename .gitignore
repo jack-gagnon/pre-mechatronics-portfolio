@@ -1,9 +1,8 @@
-# Original laboratory recordings
+# Original Week 2 recordings
 week-02/capstone-rc-loading/demo/rc-charging-demo.MOV
 week-02/lab-04-rc-circuits/demo/rc-discharge-demo.MOV
 
-# Preserve original Week 3 recordings locally
+# Original Week 3 recordings
 /week-03/lab-05-digital-inputs/demo/*.MOV
-
-# Original Week 3 Lab 6 recordings
 /week-03/lab-06-digital-logic/demo/*.MOV
+/week-03/capstone-digital-control/demo/*.MOV
