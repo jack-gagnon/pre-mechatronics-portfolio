@@ -10,3 +10,7 @@ week-02/lab-04-rc-circuits/demo/rc-discharge-demo.MOV
 # Original Week 4 recordings
 /week-04/lab-07-transistor-switching/demo/*.MOV
 /week-04/lab-08-base-drive-optimization/demo/*.MOV
+
+# Preserve original video recordings locally
+*.mov
+*.MOV
